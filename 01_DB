@@ -1,0 +1,37 @@
+create table employee(
+	id serial primary key,
+	name varchar(100) not null,
+	age int check(age > 18),
+	salary decimal(10,2),
+	department varchar(100)
+);
+
+-- Insert Single Row
+insert into employee (name,age,salary,department)
+values
+('Mayur',22,50000,'IT');
+
+-- Insert Multiple Rows
+INSERT INTO employee (name,age,salary,department)
+VALUES
+('Rahul',25,45000,'HR'),
+('Priya',24,60000,'IT'),
+('Karan',29,80000,'Sales');
+
+-- Select Everything
+SELECT * FROM employee;
+
+-- Select Specific Columns
+select name from employee;
+select salary from employee;
+select department from employee;
+
+-- Update
+update employee set name='Anuj' where id = 1;
+update employee set salary = 65000 where id = 1;
+update employee set age = 29 where name = 'Mayur';
+update employee set department = 'Data Entry' where id = 3;
+
+-- Delete
+delete from employee where id = 4;
+
