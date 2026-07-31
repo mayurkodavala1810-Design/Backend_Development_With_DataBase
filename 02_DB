@@ -1,0 +1,32 @@
+-- Conditional Operator
+-- AND OR NOT 
+
+-- AND
+SELECT * FROM employee WHERE salary>40000 AND department='IT';
+
+-- OR
+SELECT * FROM employee WHERE salary>40000 AND department='IT';
+
+-- NOT
+SELECT * FROM employee WHERE NOT department='IT';
+
+-- BETWEEN
+SELECT * FROM employee WHERE salary BETWEEN 40000 AND 70000;
+
+-- IN
+SELECT * FROM employee WHERE department IN ('IT','HR');
+
+-- LIKE
+SELECT * FROM employee WHERE name LIKE 'A%';
+
+SELECT * FROM employee WHERE name LIKE '%a';
+
+SELECT * FROM employee WHERE name LIKE '%ar%';
+
+-- LIMIT
+SELECT * FROM employee LIMIT 2;
+
+-- OFFSET
+SELECT *
+FROM employees
+LIMIT 5 OFFSET 5;
