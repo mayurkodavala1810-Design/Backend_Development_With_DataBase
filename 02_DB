@@ -30,3 +30,14 @@ SELECT * FROM employee LIMIT 2;
 SELECT *
 FROM employees
 LIMIT 5 OFFSET 5;
+
+
+-- DISTINCT
+select distinct department from employee;
+
+-- Aggregate Functions
+select count(*) from employee;
+select round(avg(salary)) from employee;
+select max(salary) from employee;
+select min(salary) from employee;
+select sum(salary) from employee;
